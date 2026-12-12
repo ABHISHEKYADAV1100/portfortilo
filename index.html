@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Abhishek Yadav | Portfolio 2026</title>
+  <meta name="description" content="Abhishek Yadav, UI/UX designer and frontend developer. Portfolio 2026.">
+  <meta name="theme-color" content="#000000">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.loader{display:none}</style></noscript>
+</head>
+
+<body>
+
+  <!-- ===== Intro loader: a dot drops, the name builds around it ===== -->
+  <div class="loader" aria-hidden="true">
+    <div class="ld-glow"></div>
+    <div class="ld-stage">
+      <div class="ld-name" data-text="ABHISHEK"></div>
+      <i class="ld-dot"></i>
+    </div>
+  </div>
+
+  <!-- Fixed 3D layer (Three.js): starfield + particle portrait -->
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav">
+    <a href="#home" class="brand">ABHISHEK YADAV</a>
+
+    <nav class="links" aria-label="Main">
+      <a href="#home" data-link="home" class="active">Home</a>
+      <a href="#about" data-link="about">About</a>
+      <a href="#work" data-link="work">Work</a>
+      <a href="#services" data-link="services">Services</a>
+      <a href="#contact" data-link="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" data-nav="home">
+
+      <!-- Portrait: use a transparent PNG. It becomes the particle portrait.
+           If particles cannot run, this image is shown instead. -->
+      <img
+        class="hero-fallback"
+        src="image/Neon Cyber-Tech Creative Portfolio Banner.png"
+        alt="Abhishek, UI/UX designer"
+      >
+
+      <div class="hero-inner">
+        <div class="hero-stack">
+          <h1 class="hero-title" data-chars>PORTFOLIO</h1>
+
+          <div class="hero-row">
+            <p class="hero-role"><strong>UI/UX</strong> <em>Designer</em></p>
+
+            <div class="hero-cta">
+              <a class="circle" href="#work" aria-label="See my work">↓</a>
+              <a class="pill" href="#contact">Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#introduction" aria-label="Scroll down"><i></i></a>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section class="section intro" id="introduction" data-nav="about">
+      <div class="wrap">
+
+        <span class="label" data-reveal>Introduction</span>
+
+        <div class="intro-grid">
+
+          <div class="intro-left">
+            <h2 class="mega" data-chars>Intro</h2>
+            <p class="tagline" data-reveal>IDEAS <i>→</i> DESIGN <i>→</i> REAL IMPACT</p>
+          </div>
+
+          <article class="glass card story-card tilt" data-reveal>
+            <div class="who">
+              <div class="photo">
+                <img src="image/image upload.jpg" alt="Abhishek Yadav">
+                <span class="ux-badge">UX</span>
+              </div>
+              <div class="who-text">
+                <b>Abhishek Yadav</b>
+                <span>UI/UX Designer &amp; Frontend Developer</span>
+              </div>
+            </div>
+
+            <p class="story" data-words>
+              Hey, I’m <b>Abhishek Yadav</b>. A UI/UX designer &amp; frontend developer who enjoys
+              creating clean, intuitive digital experiences and turning ideas into user-friendly interfaces.
+            </p>
+
+            <div class="story-foot">
+              <h3>Let’s build something <em>impactful</em> together.</h3>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" data-nav="about">
+      <div class="wrap">
+
+        <span class="label" data-reveal>About me</span>
+        <h2 class="mega md" data-chars>About</h2>
+
+        <div class="about-grid">
+
+          <!-- Education -->
+          <article class="glass card tilt" data-reveal>
+            <h3>Education</h3>
+            <div class="rule"></div>
+
+            <div class="edu">
+              <span class="eyebrow">Undergraduate</span>
+              <p>
+                Diploma in Graphics, Web Designing and Animation from MAAC Institute.
+                Bachelor of Business Administration, Sarvepalli Radhakrishnan University.
+              </p>
+              <span class="date">(2023 – 2026)</span>
+            </div>
+
+            <div class="rule"></div>
+
+            <div class="edu">
+              <span class="eyebrow">Schooling</span>
+              <p>Higher Secondary – Humanities (CBSE), Karl Huber School, Noida.</p>
+              <span class="date">(2022 – 2023)</span>
+            </div>
+          </article>
+
+          <!-- Skills -->
+          <article class="glass card tilt" data-reveal>
+            <h3>Skills</h3>
+            <div class="rule"></div>
+
+            <p class="group-title">Soft Skills</p>
+            <div class="pills">
+              <span>Critical Thinking</span>
+              <span>Problem Solving</span>
+              <span>Communication</span>
+              <span>Collaboration</span>
+            </div>
+
+            <p class="group-title">Hard Skills</p>
+            <div class="pills">
+              <span>User Research</span>
+              <span>Usability Testing</span>
+              <span>Journey Mapping</span>
+              <span>Wireframing</span>
+              <span>Prototyping</span>
+            </div>
+          </article>
+
+          <!-- Tools -->
+          <article class="glass card tilt" data-reveal>
+            <h3>Tools</h3>
+            <div class="rule"></div>
+
+            <div class="tools-grid">
+
+              <div class="tool">
+                <span class="tool-icon figma-icon">
+                  <span class="figma-dot"></span>
+                  <span class="figma-dot"></span>
+                  <span class="figma-dot"></span>
+                  <span class="figma-dot"></span>
+                  <span class="figma-dot"></span>
+                </span>
+                <span>Figma</span>
+              </div>
+
+              <div class="tool">
+                <span class="tool-icon ai-icon">Ai</span>
+                <span>Illustrator</span>
+              </div>
+
+              <div class="tool">
+                <span class="tool-icon pr-icon">Pr</span>
+                <span>Premiere Pro</span>
+              </div>
+
+              <div class="tool">
+                <span class="tool-icon ps-icon">Ps</span>
+                <span>Photoshop</span>
+              </div>
+
+              <div class="tool">
+                <span class="tool-icon ae-icon">Ae</span>
+                <span>After Effects</span>
+              </div>
+
+              <div class="tool">
+                <span class="tool-icon vscode-icon">⌁</span>
+                <span>VS Code</span>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SELECTED WORK (scrolls sideways on desktop) ============ -->
+    <section class="work" id="work" data-nav="work">
+      <div class="work-pin">
+
+        <div class="work-head">
+          <div>
+            <span class="label">Selected work</span>
+            <h2 class="mega sm" data-chars>Work</h2>
+          </div>
+          <p class="work-count" aria-hidden="true"><b class="cur">01</b><span> / 03</span></p>
+        </div>
+
+        <div class="work-track">
+
+          <!-- PROJECT 1 -->
+          <article class="project glass tilt">
+            <a class="p-img" href="https://www.figma.com/proto/tOuztGlF9i4W7rX2qbe6n9/portfolio?node-id=827-1053&t=XEWpJJKHSCiNuflA-1" target="_blank" rel="noopener">
+              <img src="image/Project 1 image (1).png" alt="MAAC Noida Inquiry App">
+            </a>
+            <div class="p-info">
+              <span class="p-no">01</span>
+              <div class="p-text">
+                <h3>MAAC Noida Inquiry App</h3>
+                <p>Student inquiry experience designed to make course discovery and enquiry simpler.</p>
+              </div>
+              <a class="p-go" href="https://www.figma.com/proto/tOuztGlF9i4W7rX2qbe6n9/portfolio?node-id=827-1053&t=XEWpJJKHSCiNuflA-1" target="_blank" rel="noopener" aria-label="Open MAAC Noida Inquiry App prototype">↗</a>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project glass tilt">
+            <a class="p-img" href="https://www.figma.com/proto/tOuztGlF9i4W7rX2qbe6n9/portfolio?node-id=771-406&t=XEWpJJKHSCiNuflA-1" target="_blank" rel="noopener">
+              <img src="image/TEMP PROJECT IMAGE - SurelyGo.png" alt="Quick Bite food delivery app">
+            </a>
+            <div class="p-info">
+              <span class="p-no">02</span>
+              <div class="p-text">
+                <h3>Quick Bite</h3>
+                <p>Food delivery app experience focused on clean fresh food delivered for users.</p>
+              </div>
+              <a class="p-go" href="https://www.figma.com/proto/tOuztGlF9i4W7rX2qbe6n9/portfolio?node-id=771-406&t=XEWpJJKHSCiNuflA-1" target="_blank" rel="noopener" aria-label="Open Quick Bite prototype">↗</a>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article class="project glass tilt">
+            <a class="p-img" href="file:///C:/Users/ABHISHEK%20YADAV/OneDrive/Pictures/sotm%20jan.pdf" target="_blank" rel="noopener">
+              <img src="image/Project 1 image.png" alt="MAAC Noida Website">
+            </a>
+            <div class="p-info">
+              <span class="p-no">03</span>
+              <div class="p-text">
+                <h3>MAAC Noida Website</h3>
+                <p>Student inquiry experience designed to make course discovery and enquiry simpler.</p>
+              </div>
+              <a class="p-go" href="file:///C:/Users/ABHISHEK%20YADAV/OneDrive/Pictures/sotm%20jan.pdf" target="_blank" rel="noopener" aria-label="Open MAAC Noida Website case">↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECT OVERVIEW (cards stack as you scroll) ============ -->
+    <section class="section overview" id="overview" data-nav="work">
+      <div class="wrap">
+
+        <span class="label" data-reveal>Project overview</span>
+        <h2 class="mega md" data-chars>Overview</h2>
+
+        <div class="stack">
+
+          <article class="stack-card glass" style="--i:0">
+            <div class="sc-left">
+              <span class="sc-no">01</span>
+              <h3>Problem</h3>
+            </div>
+            <div class="sc-body">
+              <p>
+                Students exploring creative careers often have to go through a lot of
+                information before they can understand which course is right for them.
+                The existing enquiry journey can also feel lengthy and disconnected.
+              </p>
+              <p>
+                The challenge was to make course discovery easier while creating a
+                simple and focused path towards enquiry.
+              </p>
+            </div>
+          </article>
+
+          <article class="stack-card glass" style="--i:1">
+            <div class="sc-left">
+              <span class="sc-no">02</span>
+              <h3>Impact</h3>
+            </div>
+            <div class="sc-body">
+              <p>Students can quickly explore courses based on their interests.</p>
+              <p>Important course information is presented in a clear hierarchy.</p>
+              <p>The enquiry flow reduces unnecessary steps between course discovery and contact.</p>
+              <p>A structured experience helps students make a more informed decision.</p>
+            </div>
+          </article>
+
+          <article class="stack-card glass hl" style="--i:2">
+            <div class="sc-left">
+              <span class="sc-no">03</span>
+              <h3>Solution</h3>
+            </div>
+            <div class="sc-body">
+              <p>
+                I designed a mobile-first experience that brings course discovery,
+                course information, centre exploration and enquiry into one connected journey.
+              </p>
+              <p>
+                The interface focuses on clear navigation, simple content hierarchy
+                and a low-friction enquiry process.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DESIGN PROCESS ============ -->
+    <section class="section process" id="services" data-nav="services">
+      <div class="wrap">
+
+        <span class="label" data-reveal>Design process</span>
+        <h2 class="mega md" data-chars>Process</h2>
+
+        <ol class="steps">
+          <span class="steps-line" aria-hidden="true"><i class="steps-fill"></i></span>
+
+          <li class="step glass"><span class="n">01</span><h3>Research</h3></li>
+          <li class="step glass"><span class="n">02</span><h3>Define</h3></li>
+          <li class="step glass"><span class="n">03</span><h3>Ideate</h3></li>
+          <li class="step glass"><span class="n">04</span><h3>Wireframe</h3></li>
+          <li class="step glass"><span class="n">05</span><h3>Design</h3></li>
+          <li class="step glass"><span class="n">06</span><h3>Prototype</h3></li>
+        </ol>
+
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" data-nav="contact">
+      <div class="wrap center">
+
+        <span class="label" data-reveal>Available for new projects</span>
+        <h2 class="mega md" data-chars>Let’s talk</h2>
+
+        <p class="lead" data-reveal>
+          Have an idea, a product or a redesign in mind? Let’s turn it into something people enjoy using.
+        </p>
+
+        <!-- EDIT: put your real email address in the href below -->
+        <a class="btn" data-magnetic data-reveal href="mailto:your-email@example.com">
+          Say hello <span>↗</span>
+        </a>
+
+        <footer class="foot">
+          <span>© 2026 Abhishek Yadav</span>
+          <a href="#home">Back to top ↑</a>
+        </footer>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Libraries load from a CDN, so you need internet. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
